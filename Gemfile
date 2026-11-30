@@ -1,6 +1,6 @@
 source "https://rubygems.org"
 
-gem "json", "3.1.0"
+gem "json", "3.2.0"
 
 
 gem "aws-sdk-s3", "~> 1.243", require: false
