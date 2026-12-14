@@ -5,7 +5,9 @@ rails server
 rails tailwindcss:watch
 
 # build and run the application using Docker Compose 
-docker compose up --build
+docker build -t mocphuong .
+docker images
+docker run --rm --env-file .env mocphuong bundle exec rails db:create db:migrate db:seed
 
 # check
 echo %RAILS_ENV%
